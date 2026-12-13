@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: 💬 Discussions
-    url: https://github.com/bon-clevique/react-native-simple-scanner/discussions
+    url: https://github.com/Teebon/react-native-simple-scanner/discussions
     about: For questions and general discussions, please use GitHub Discussions.
   - name: 💬 Discussions（日本語）
-    url: https://github.com/bon-clevique/react-native-simple-scanner/discussions
+    url: https://github.com/Teebon/react-native-simple-scanner/discussions
     about: 質問や一般的な議論は GitHub Discussions をご利用ください。

@@ -19,7 +19,7 @@ If an entry differs, review the existing trust before changing it.
 | Field                | Value                                                       |
 | -------------------- | ----------------------------------------------------------- |
 | Provider             | GitHub Actions                                              |
-| Organization or user | `bon-clevique`                                              |
+| Organization or user | `Teebon`                                                    |
 | Repository           | `react-native-simple-scanner`                               |
 | Workflow filename    | `release.yml` (filename only)                               |
 | Environment name     | Leave empty; the workflow does not use a GitHub environment |

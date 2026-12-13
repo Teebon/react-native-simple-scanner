@@ -13,7 +13,7 @@
       "contributions": ["code"]
     },
     {
-      "login": "bon-clevique",
+      "login": "Teebon",
       "name": "bon.clevique",
       "avatar_url": "https://avatars.githubusercontent.com/u/91051205?v=4",
       "profile": "https://bonbanbon.notion.site/About-bon-d9ae5bca197d46ec8566250a4ec8f062?pvs=4",
@@ -21,7 +21,7 @@
     }
   ],
   "projectName": "react-native-simple-scanner",
-  "projectOwner": "Clevique",
+  "projectOwner": "Teebon",
   "repoType": "github",
   "repoHost": "https://github.com",
   "skipCi": true,

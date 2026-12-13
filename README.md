@@ -3,7 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/react-native-simple-scanner.svg)](https://www.npmjs.com/package/react-native-simple-scanner)
 [![npm downloads](https://img.shields.io/npm/dm/react-native-simple-scanner.svg)](https://www.npmjs.com/package/react-native-simple-scanner)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/bon-clevique/react-native-simple-scanner/blob/master/CONTRIBUTING.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Teebon/react-native-simple-scanner/blob/master/CONTRIBUTING.md)
 
 A lightweight and simple barcode/QR code scanner for React Native with Fabric View support.
 
@@ -571,8 +571,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 <table>
   <tbody>
     <tr>
-      <td align="center" valign="top" width="14.28%"><a href="https://clevique.app/"><img src="https://avatars.githubusercontent.com/u/251686758?v=4&size=100" width="100px" height="100px" alt="Clevique.app"/><br /><sub><b>Clevique.app</b></sub></a><br /><a href="https://github.com/Clevique/react-native-simple-scanner/commits?author=Clevique" title="Code">💻</a></td>
-      <td align="center" valign="top" width="14.28%"><a href="https://bonbanbon.notion.site/About-bon-d9ae5bca197d46ec8566250a4ec8f062?pvs=4"><img src="https://avatars.githubusercontent.com/u/91051205?v=4&size=100" width="100px" height="100px" alt="bon.clevique"/><br /><sub><b>bon.clevique</b></sub></a><br /><a href="https://github.com/Clevique/react-native-simple-scanner/commits?author=bon-clevique" title="Code">💻</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://clevique.app/"><img src="https://avatars.githubusercontent.com/u/251686758?v=4&size=100" width="100px" height="100px" alt="Clevique.app"/><br /><sub><b>Clevique.app</b></sub></a><br /><a href="https://github.com/Teebon/react-native-simple-scanner/commits?author=Clevique" title="Code">💻</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://bonbanbon.notion.site/About-bon-d9ae5bca197d46ec8566250a4ec8f062?pvs=4"><img src="https://avatars.githubusercontent.com/u/91051205?v=4&size=100" width="100px" height="100px" alt="bon.clevique"/><br /><sub><b>bon.clevique</b></sub></a><br /><a href="https://github.com/Teebon/react-native-simple-scanner/commits?author=Teebon" title="Code">💻</a></td>
     </tr>
   </tbody>
 </table>
