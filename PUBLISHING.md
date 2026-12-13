@@ -8,7 +8,7 @@
 
 - **パッケージ名**: `react-native-simple-scanner`
 - **現在のバージョン**: `0.1.0`
-- **リポジトリ**: `https://github.com/bon-clevique/react-native-simple-scanner.git`
+- **リポジトリ**: `https://github.com/Teebon/react-native-simple-scanner.git`
 - **iOS対応**: ✅ 完了（iOS 14+）
 - **Android対応**: ⚠️ 未対応（Roadmap Phase 2に明記済み）
 
@@ -31,11 +31,11 @@
 - [x] `description` が明確か
   - ✅ "A lightweight and simple barcode/QR code scanner for React Native"
 - [x] `repository.url` が新しいリポジトリを指しているか
-  - ✅ `https://github.com/bon-clevique/react-native-simple-scanner.git`
+  - ✅ `https://github.com/Teebon/react-native-simple-scanner.git`
 - [x] `bugs.url` が正しいか
-  - ✅ `https://github.com/bon-clevique/react-native-simple-scanner/issues`
+  - ✅ `https://github.com/Teebon/react-native-simple-scanner/issues`
 - [x] `homepage` が正しいか
-  - ✅ `https://github.com/bon-clevique/react-native-simple-scanner#readme`
+  - ✅ `https://github.com/Teebon/react-native-simple-scanner#readme`
 - [x] `author` 情報が正しいか
   - ✅ `Clevique <bon@clevique.app>`
 - [x] `license` が設定されているか
@@ -344,12 +344,12 @@ ls -la lib/
    {
      "repository": {
        "type": "git",
-       "url": "git+https://github.com/bon-clevique/react-native-simple-scanner.git"
+       "url": "git+https://github.com/Teebon/react-native-simple-scanner.git"
      },
      "bugs": {
-       "url": "https://github.com/bon-clevique/react-native-simple-scanner/issues"
+       "url": "https://github.com/Teebon/react-native-simple-scanner/issues"
      },
-     "homepage": "https://github.com/bon-clevique/react-native-simple-scanner#readme"
+     "homepage": "https://github.com/Teebon/react-native-simple-scanner#readme"
    }
    ```
 

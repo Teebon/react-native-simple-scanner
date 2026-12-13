@@ -19,7 +19,7 @@ body:
       options:
         - label: I have searched for existing issues and discussions to avoid duplicates.
           required: true
-        - label: I have read the [README](https://github.com/bon-clevique/react-native-simple-scanner#readme) and documentation.
+        - label: I have read the [README](https://github.com/Teebon/react-native-simple-scanner#readme) and documentation.
           required: true
 
   - type: dropdown
