@@ -3,15 +3,12 @@ name: Scorecard Supply Chain Security
 on:
   push:
     branches:
-      - main
+      - master
   schedule:
     - cron: '0 0 * * 0' # Weekly on Sunday
   workflow_dispatch:
 
-permissions:
-  security-events: write
-  id-token: write
-  contents: read
+permissions: {}
 
 jobs:
   analysis:
@@ -33,7 +30,7 @@ jobs:
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
 
       - name: Run analysis
-        uses: ossf/scorecard-action@e38b1902ae4f44df626f11ba073e63aec8ee0f80 # v2.3.1
+        uses: ossf/scorecard-action@23f22cd43608bae7a1f1fa2603d7314dee9538a5 # v2.6.0
         with:
           results_file: results.sarif
           results_format: sarif
