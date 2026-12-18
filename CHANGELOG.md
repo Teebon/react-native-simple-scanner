@@ -1,3 +1,9 @@
+## [1.0.2](https://github.com/Teebon/react-native-simple-scanner/compare/v1.0.1...v1.0.2) (2026-12-18)
+
+### Bug Fixes
+
+- **deps:** semverを同じメジャー内で更新する ([307743e](https://github.com/Teebon/react-native-simple-scanner/commit/307743e55738162f04b1ee923acf1e33d3842528))
+
 ## [1.0.1](https://github.com/Teebon/react-native-simple-scanner/compare/v1.0.0...v1.0.1) (2026-12-13)
 
 ### Bug Fixes
