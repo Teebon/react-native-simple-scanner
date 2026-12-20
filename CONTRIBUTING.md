@@ -11,7 +11,7 @@ This project is a monorepo managed using [pnpm workspaces](https://pnpm.io/works
 - The library package in the root directory.
 - An example app in the `example/` directory.
 
-To get started, use [Node.js](https://nodejs.org/) 26.15.0, pinned in [`.nvmrc`](./.nvmrc) and both `.tool-versions` files. The library and example require Node.js 26.15.0 or later. The repository enables `engine-strict` to enforce the minimum during dependency installation.
+To get started, use [Node.js](https://nodejs.org/) 26.15.1, pinned in [`.nvmrc`](./.nvmrc) and both `.tool-versions` files. The library and example require Node.js 26.15.0 or later. The repository enables `engine-strict` to enforce the minimum during dependency installation.
 
 Use `nvm install && nvm use`, or run `asdf install` from the repository root, before installing dependencies. When raising the security baseline, update both manifests and all three version-pin files together; the fixed patch version ensures that development, native builds, and publication use the same Node.js release.
 
