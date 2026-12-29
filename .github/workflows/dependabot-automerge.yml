@@ -1,0 +1,47 @@
+name: Dependabot auto-merge
+
+on: pull_request
+
+permissions: {}
+
+jobs:
+  automerge:
+    if: github.event.pull_request.user.login == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Fetch Dependabot metadata
+        id: meta
+        uses: dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98 # v3.1.0
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+      # Auto-merge only when every updated dependency is a patch,
+      # or a minor bump of a package already at 1.0 or above.
+      # A 0.x minor (e.g. @react-native/* 0.84 -> 0.89) can carry
+      # breaking changes, so it stays with a human.
+      - name: Decide whether this PR may auto-merge
+        id: gate
+        env:
+          DEPS_JSON: ${{ steps.meta.outputs.updated-dependencies-json }}
+        run: |
+          verdict=$(jq -r '
+            if length == 0 then "no"
+            elif all(.[];
+              .updateType == "version-update:semver-patch"
+              or (.updateType == "version-update:semver-minor"
+                  and ((.prevVersion // "") | test("^v?[1-9][0-9]*\\."))))
+            then "yes"
+            else "no"
+            end' <<< "$DEPS_JSON")
+          echo "automerge=$verdict" >> "$GITHUB_OUTPUT"
+          jq -r '.[] | "\(.dependencyName) \(.prevVersion) -> \(.newVersion) \(.updateType)"' <<< "$DEPS_JSON"
+
+      - name: Enable auto-merge
+        if: steps.gate.outputs.automerge == 'yes'
+        run: gh pr merge --auto --squash "$PR_URL"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
