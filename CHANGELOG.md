@@ -1,3 +1,23 @@
+## [1.0.2](https://github.com/Teebon/react-native-simple-scanner/compare/v1.0.1...v1.0.2) (2026-12-18)
+
+### Bug Fixes
+
+- **deps:** semverを同じメジャー内で更新する ([307743e](https://github.com/Teebon/react-native-simple-scanner/commit/307743e55738162f04b1ee923acf1e33d3842528))
+
+## [1.0.1](https://github.com/Teebon/react-native-simple-scanner/compare/v1.0.0...v1.0.1) (2026-12-13)
+
+### Bug Fixes
+
+- **release:** point package metadata to Teebon ([#182](https://github.com/Teebon/react-native-simple-scanner/issues/182)) ([820c1ae](https://github.com/Teebon/react-native-simple-scanner/commit/820c1ae3e0ad68cba3f83855a6e43ad11e14ffaa))
+
+# [1.0.0](https://github.com/bon-clevique/react-native-simple-scanner/compare/v0.3.8...v1.0.0) (2026-12-09)
+
+- feat!: require Node.js 26.15.0 or later ([#181](https://github.com/bon-clevique/react-native-simple-scanner/issues/181)) ([3bbd4fe](https://github.com/bon-clevique/react-native-simple-scanner/commit/3bbd4fe001232e8c627eaa6eaebb937430e27999))
+
+### BREAKING CHANGES
+
+- The minimum supported Node.js version is now 26.15.0.
+
 ## [0.3.8](https://github.com/bon-clevique/react-native-simple-scanner/compare/v0.3.7...v0.3.8) (2026-11-02)
 
 ### Bug Fixes

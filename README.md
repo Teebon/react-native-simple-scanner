@@ -3,7 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/react-native-simple-scanner.svg)](https://www.npmjs.com/package/react-native-simple-scanner)
 [![npm downloads](https://img.shields.io/npm/dm/react-native-simple-scanner.svg)](https://www.npmjs.com/package/react-native-simple-scanner)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/bon-clevique/react-native-simple-scanner/blob/master/CONTRIBUTING.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Teebon/react-native-simple-scanner/blob/master/CONTRIBUTING.md)
 
 A lightweight and simple barcode/QR code scanner for React Native with Fabric View support.
 
@@ -507,7 +507,7 @@ describe('ScannerScreen', () => {
 
 - The development and native-build baseline is React Native 0.84.1 with React 19.3.1 and the New Architecture (Fabric).
 - With this baseline, iOS >= 15.1 and Xcode >= 16.1 are required by React Native. The podspec uses React Native's `min_ios_version_supported`, so the minimum follows the host app's React Native version.
-- Node.js must satisfy `^22.23.4 || ^24.22.1 || ^26.12.1`. These floors include the [October 2026 Node.js security fixes](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases), including the eMudhra CA update. Development and CI are pinned to Node.js 24.22.3 in `.nvmrc` and both `.tool-versions` files. This repository enables `engine-strict` to reject incompatible Node.js versions during dependency installation; consumers receive the published `engines.node` requirement, whose enforcement depends on their package-manager settings.
+- Install Node.js 26.15.0 or later before upgrading the scanner. Version 0.3.8 is the last release that supports Node.js 22 and 24. The minimum version is used to build and test the library and the Android and iOS examples.
 - Android remains experimental: minimum SDK 24, compile SDK >= 36, AGP >= 8.9.1, and JDK 17. CameraX is pinned consistently to 1.6.2 and the bundled ML Kit barcode model to 17.3.0. Permission helpers use `PermissionsAndroid`. `isScanning={false}` pauses detection while keeping the preview, and `barcodeTypes={[]}` disables detection. Backgrounding or detaching the view releases its own camera use cases; resuming or reattaching restores the selected formats and flash setting. Android readiness and error callbacks follow native camera state.
 - TypeScript 6.0.3 is used for validation. Older React Native and TypeScript versions are not covered by the current checks.
 
@@ -571,8 +571,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 <table>
   <tbody>
     <tr>
-      <td align="center" valign="top" width="14.28%"><a href="https://clevique.app/"><img src="https://avatars.githubusercontent.com/u/251686758?v=4&size=100" width="100px" height="100px" alt="Clevique.app"/><br /><sub><b>Clevique.app</b></sub></a><br /><a href="https://github.com/Clevique/react-native-simple-scanner/commits?author=Clevique" title="Code">💻</a></td>
-      <td align="center" valign="top" width="14.28%"><a href="https://bonbanbon.notion.site/About-bon-d9ae5bca197d46ec8566250a4ec8f062?pvs=4"><img src="https://avatars.githubusercontent.com/u/91051205?v=4&size=100" width="100px" height="100px" alt="bon.clevique"/><br /><sub><b>bon.clevique</b></sub></a><br /><a href="https://github.com/Clevique/react-native-simple-scanner/commits?author=bon-clevique" title="Code">💻</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://clevique.app/"><img src="https://avatars.githubusercontent.com/u/251686758?v=4&size=100" width="100px" height="100px" alt="Clevique.app"/><br /><sub><b>Clevique.app</b></sub></a><br /><a href="https://github.com/Teebon/react-native-simple-scanner/commits?author=Clevique" title="Code">💻</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://bonbanbon.notion.site/About-bon-d9ae5bca197d46ec8566250a4ec8f062?pvs=4"><img src="https://avatars.githubusercontent.com/u/91051205?v=4&size=100" width="100px" height="100px" alt="bon.clevique"/><br /><sub><b>bon.clevique</b></sub></a><br /><a href="https://github.com/Teebon/react-native-simple-scanner/commits?author=Teebon" title="Code">💻</a></td>
     </tr>
   </tbody>
 </table>
