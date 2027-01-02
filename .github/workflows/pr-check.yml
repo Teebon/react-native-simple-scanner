@@ -47,8 +47,9 @@ jobs:
           fi
 
       - name: Validate PR title format
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
         run: |
-          PR_TITLE="${{ github.event.pull_request.title }}"
           if [ -z "$PR_TITLE" ]; then
             echo "❌ PR title is empty"
             exit 1
